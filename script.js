@@ -1,0 +1,1 @@
+document.writeln("This is the script of the index page");
